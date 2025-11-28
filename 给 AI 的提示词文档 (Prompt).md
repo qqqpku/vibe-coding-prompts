@@ -20,7 +20,7 @@ It must support both local storage (IndexedDB) and cloud sync (Supabase).
     -   Each log card should show the summary and allow "Edit" or "Delete".
 
 3.  **Data Storage (Hybrid Strategy)**:
-    -   **Abstraction Layer**: Create a [storage.js](cci:7://file:///Users/charlesqi/Desktop/antigdemo/baby-log/src/services/storage.js:0:0-0:0) service that switches between Local and Cloud modes.
+    -   **Abstraction Layer**: Create a [storage.js]xxxxxxx/src/services/storage.js:0:0-0:0) service that switches between Local and Cloud modes.
     -   **Local Mode**: Use IndexedDB (via `idb` library) as the default fallback.
     -   **Cloud Mode**: Use Supabase if environment variables (`VITE_SUPABASE_URL`, `VITE_SUPABASE_ANON_KEY`) are present.
     -   **Data Isolation**: Implement a simple password-based auth. Hash the password to generate a `user_id`. Use this `user_id` to filter data in Supabase, ensuring users only see their own data.
@@ -40,6 +40,7 @@ It must support both local storage (IndexedDB) and cloud sync (Supabase).
 -   Ensure the app works offline (PWA capabilities are a plus but not required initially).
 
 ==============================================================================
+
 逐句解析：为什么要这么写？
 下面我为您解释每一部分的作用，帮您理解如何与 AI 有效沟通。
 
